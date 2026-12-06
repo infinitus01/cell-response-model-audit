@@ -1,0 +1,4 @@
+case,method,mae,treated_cells,control_cells,treated_wells,control_wells,status
+A549_Panobinostat,mean_only,0.04795,20,20,1,1,previously_reported_pilot
+A549_Panobinostat,model_correction_parser_A,0.04154,20,20,1,1,previously_reported_pilot
+A549_Panobinostat,model_correction_parser_B,0.04084,20,20,1,1,previously_reported_pilot

@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "scope": "preflight, stop classification, parser QA, post-decoder scoring",
+  "stop": {
+    "stop_at_cap": "natural",
+    "truncated": "truncated",
+    "all_pad": "invalid",
+    "natural_with_padding": "natural",
+    "early_no_stop": "invalid",
+    "bad_after_stop": "invalid"
+  },
+  "parser_demo": {
+    "keep_first": {
+      "order": [
+        "+F01",
+        "-F02",
+        "+F03"
+      ],
+      "duplicates": 1
+    },
+    "keep_last": {
+      "order": [
+        "-F02",
+        "+F01",
+        "+F03"
+      ],
+      "duplicates": 1
+    }
+  },
+  "score": {
+    "no_change_mae": 0.75,
+    "prior_mae": 0.4166666666666667,
+    "model_mae": 0.19999999999999998
+  }
+}

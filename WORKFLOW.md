@@ -1,0 +1,12 @@
+# Validation workflow
+
+1. **Lock the comparison.** Record model revision, tokenizer revision, environment, control provenance, matched condition, score scale, feature set, decoder, duplicate/unknown policy and sampling settings. Keep the scoring target separate until the lock is witnessed; check overlap rather than declaring a new case unseen. Keep original UTF-8 bytes and record any line-ending normalization separately. Token IDs hash convention: a compact JSON integer array, UTF-8 with no spaces or final newline.
+2. **Preserve inference evidence.** Run one explicitly authorized case in the pinned environment. Save raw generated IDs, elapsed time, cap and effective settings, plus the model's stop IDs. A stop token as the last allowed token is natural; an output at cap without a stop token is truncated. Empty, all PAD, and malformed outputs are not successful predictions. Don't automatically promote or rerun incomplete outputs.
+3. **Replay on CPU.** Reconstruct predictions using the original pinned decoder. For a fair comparison use one fixed evaluation set and the same scale for all options: no change, mean prior and model-adjusted prior. Compare with matched data; no silent fill for missing features or mixing log and linear scales. In an independent study report donor/well dependence, uncertainty and cross-seed variability rather than treating cells as independent. The released synthetic script checks an already assembled matched scoring table; it neither implements the biological decoder nor proves that upstream scales match.
+4. **Review and release.** Publish only allowed inputs or use source links; retain the hashes, caveats, and failed results. Separate artifact replay, fresh inference, and validation against held-out measurements.
+
+## Historical checkpoints (reported, not rerun here)
+
+- Locked B1: 4,128 input IDs; compact-array SHA-256 `132e0a53a9a65fad88262e1511907af74796cfcafe0160e6cd220f5018af43b2`. This is the new baseline, not the earlier Colab prompt.
+- RTX 3090 full single-case inference: about 19m32s inference; 8,192 new tokens capped, not a natural stop. Peak memory, exact settings and data identity should be verified from the original run record before a public reproducibility claim.
+- CPU pilot: compared 20 treated cells and 20 control cells with one well per side on the same plate. Match expression averaging and transformation order; the Tahoe wide deltas in linear space are not interchangeable with averaged log-space measurements.

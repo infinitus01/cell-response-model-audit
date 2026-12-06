@@ -1,0 +1,5 @@
+# A549 pilot: minimal metric replay
+Run python -B verify.py. No model, network or external package is needed.
+This export contains only matched absolute errors, with rows sorted by error rather than gene order. No gene names, expression values, predictions, cell-level rows, prompts, model files or local paths are included. Pairing across the three methods is retained on each row. No raw data or training membership inference is provided.
+The historical target is treated expression on 19,720 aligned features after aggregating one 20-cell treatment well (smp_2546) and comparing methods on the same target. One same-plate 20-cell DMSO control well (smp_2549) was used in the broader pilot; these columns are NOT the treated-minus-control diagnostic. The source run was truncated at 8,192 tokens and training overlap is unknown. A/B in the share card correspond to notebook_repeats / cloud_first_seen. Do not interpret scores as independently validated predictive or clinical performance.
+Upstream: https://huggingface.co/datasets/tahoebio/Tahoe-100M (CC0-1.0); https://huggingface.co/google/cellgemma-e4b (Apache-2.0). No upstream model files are redistributed here.

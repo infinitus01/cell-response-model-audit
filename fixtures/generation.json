@@ -1,0 +1,8 @@
+{
+  "stop_at_cap": [9,10,12,1],
+  "truncated": [9,10,12,13],
+  "all_pad": [0,0,0,0],
+  "natural_with_padding": [9,1,0,0],
+  "early_no_stop": [9,10,12],
+  "bad_after_stop": [9,1,10,0]
+}

@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "prompt_sha256": "047fb02276b97b829820e3b5cb7bf9085151ac15a24461c5efb791d4eb674ae6",
+  "input_ids_sha256": "136c79a026ea17b080a5d3fd1bde699bda0e5b256d67036f424836bd76af1002",
+  "generation_sha256": "6110861bebadadbef3cb6815bb545b9bddcdc0acbee62c0ee0c9cf742ca65c25",
+  "decoded_scores_sha256": "06064a618bf90a6f6759ca8955e0a0068d1370c0626c4e655386eb36054e8e8e",
+  "max_new_tokens": 4,
+  "eos_ids": [
+    1,
+    2
+  ],
+  "pad_id": 0,
+  "expected_stop": {
+    "stop_at_cap": "natural",
+    "truncated": "truncated",
+    "all_pad": "invalid",
+    "natural_with_padding": "natural",
+    "early_no_stop": "invalid",
+    "bad_after_stop": "invalid"
+  },
+  "signed_fixture": "+F01 -F02 +F01 +F03",
+  "vocabulary": [
+    "F01",
+    "F02",
+    "F03"
+  ]
+}

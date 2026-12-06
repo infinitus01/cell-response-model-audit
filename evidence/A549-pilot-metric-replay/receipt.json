@@ -1,0 +1,38 @@
+{
+  "scope": "archived single-case post-decoder scoring only",
+  "feature_count": 19720,
+  "status": "PASS_PIPELINE_ONLY",
+  "culture": "A549 / CVCL_0023",
+  "drug": "Panobinostat 0.5 uM",
+  "plate": 11,
+  "treatment_sample": "smp_2546",
+  "control_sample": "smp_2549",
+  "cells_per_well": 20,
+  "wells_per_group": 1,
+  "holdout": "unknown",
+  "generation_status": "truncated at 8192",
+  "metric_target": "treated expression; sum aligned counts over 20 cells, rescale to 1543, apply log1p",
+  "row_order": "lexicographic by the three absolute errors; IDs are sequential positions, not gene IDs",
+  "archive_sha256": {
+    "targets.json": "8ec4c9d70d84b37800c741b5182db72d41ed6c2cb3ca8c1c21603f55c7fbd5b2",
+    "decoder_cpu.json": "eaccf73c2df573950d19a2e3e80f87f4722ceb23c7203f460ca92a39098a4709",
+    "score.json": "06055bca6a5d7111e756e4002d98a5992344743afaf9bb72e407821966691e57",
+    "raw_3090.json": "23dc69fc2ac0690cc110d0d49c54f309ae829818904be5f260934d995f5a774c",
+    "cohort.json": "bcf1d30efd3719af55b405d29e300f977f4b6dadb0e290558ce92fb50c19b6eb"
+  },
+  "table_sha256": "e74cdd12ccccc7eef707f9cc28e517e5214c6696a35b3464fdb6369fe226690f",
+  "archived_expected": {
+    "mean_shift": {
+      "mae": 0.047952396916335384,
+      "rmse": 0.09921980302130559
+    },
+    "notebook_repeats": {
+      "mae": 0.04154371437085591,
+      "rmse": 0.07994212797147461
+    },
+    "cloud_first_seen": {
+      "mae": 0.04084053401065078,
+      "rmse": 0.07775693462541802
+    }
+  }
+}

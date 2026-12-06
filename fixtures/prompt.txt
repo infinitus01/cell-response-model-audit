@@ -1,0 +1,1 @@
+Synthetic assay fixture only. No model prompt or specimen.
